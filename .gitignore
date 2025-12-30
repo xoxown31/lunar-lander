@@ -1,0 +1,20 @@
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경 (Conda, venv 등)
+lunar_env/
+.venv/
+env/
+
+# 강화학습 결과물 (매우 중요)
+logs/
+models/
+*.zip
+
+# IDE 및 OS 관련
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
